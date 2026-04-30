@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hook Pressure Washing</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #0a3d62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1e90ff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center/cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services, .pricing {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #1e90ff;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hook Pressure Washing</h1>
+    <p>Making Your Property Look Brand New</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#booking">Book</a>
+</nav>
+
+<div class="hero">
+    <h1>Professional Pressure Washing</h1>
+    <p>Driveways • Houses • Decks • Sidewalks</p>
+</div>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card"><h3>Driveways</h3><p>Deep cleaning for stains and dirt</p></div>
+        <div class="card"><h3>Houses</h3><p>Safe exterior soft washing</p></div>
+        <div class="card"><h3>Decks</h3><p>Restore wood surfaces</p></div>
+        <div class="card"><h3>Sidewalks</h3><p>Brighten walkways</p></div>
+    </div>
+</section>
+
+<section id="pricing" class="section">
+    <h2>Pricing</h2>
+    <div class="pricing">
+        <div class="card">
+            <h3>Driveways</h3>
+            <p>$50 - $150</p>
+        </div>
+        <div class="card">
+            <h3>Houses</h3>
+            <p>$100 - $300</p>
+        </div>
+        <div class="card">
+            <h3>Decks</h3>
+            <p>$75 - $200</p>
+        </div>
+        <div class="card">
+            <h3>Sidewalks</h3>
+            <p>$40 - $120</p>
+        </div>
+    </div>
+    <p>*Prices vary depending on size and condition*</p>
+</section>
+
+<section id="booking" class="section">
+    <h2>Book a Service</h2>
+    <form onsubmit="sendEmail(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="address" placeholder="Address" required>
+        <textarea id="details" placeholder="What do you need cleaned?" required></textarea>
+        <button type="submit">Request Booking</button>
+    </form>
+</section>
+
+<footer>
+    <p>📞 (785) 409-9064 | Shawnee, Kansas</p>
+    <p>© 2026 Hook Pressure Washing</p>
+</footer>
+
+<script>
+function sendEmail() {
+    let name = document.getElementById('name').value;
+    let phone = document.getElementById('phone').value;
+    let address = document.getElementById('address').value;
+    let details = document.getElementById('details').value;
+
+    let subject = "New Booking Request";
+    let body = `Name: ${name}%0D%0APhone: ${phone}%0D%0AAddress: ${address}%0D%0ADetails: ${details}`;
+
+    window.location.href = `mailto:hookpressurewashing@gmail.com?subject=${subject}&body=${body}`;
+}
+</script>
+
+</body>
+</html>
